@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Pacifico&display=swap">
+<link rel="stylesheet" href="style.css">
+<title>Hold on…</title></head>
+<body data-page="gate"><main>
+<h1>Hold on, who’s there? 🔒</h1>
+<div class="card"><b id="q"></b><br>Show your answer with your fingers, one number at a time. Both hands count together, so 7 is five fingers on one hand and two on the other. Make fists for a zero.</div>
+<div class="cam" id="cam" hidden><video id="vid" playsinline muted></video><div class="seen" id="seen"></div></div>
+<div class="bar" id="bar" hidden><i></i></div>
+<div id="dots"></div>
+<p id="status"></p>
+<button class="btn" id="start">Open camera</button>
+<p class="fine">Your camera stays on your device. Nothing is recorded or sent anywhere.<br>Camera not opening? Open this page in Chrome or Safari instead of inside WhatsApp or Instagram.</p>
+<details class="card"><summary>Camera not working?</summary>
+<input id="typed" inputmode="numeric" maxlength="4" placeholder="Type it instead"><button class="btn" id="go">Open</button></details>
+</main><script src="script.js"></script></body></html>
